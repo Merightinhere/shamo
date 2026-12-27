@@ -1,9 +1,9 @@
-# fly.toml app configuration file generated for shamo on 2026-12-27T00:09:35Z
+# fly.toml app configuration file generated for shamo-m2fkfa on 2026-12-27T02:52:55Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
-app = 'shamo'
+app = 'shamo-m2fkfa'
 primary_region = 'iad'
 
 [build]
